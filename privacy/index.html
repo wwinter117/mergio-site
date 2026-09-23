@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mergio Privacy Policy</title>
+<meta name="description" content="Privacy policy for Mergio, a local-first Markdown notes app for iOS, iPadOS and macOS. Mergio collects no personal data.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5b5b60;
+    --rule: #e4e4e9;
+    --card: #f6f6f8;
+    --accent: #0a5fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131316;
+      --fg: #ececf0;
+      --muted: #a3a3ab;
+      --rule: #2d2d33;
+      --card: #1c1c21;
+      --accent: #6fa8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: .3rem .6rem; margin: 0 0 2rem; font-size: .9rem; }
+  .crumbs a { color: var(--accent); text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .7rem; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: .95rem; margin: 0 0 2.2rem; }
+  h2 { font-size: 1.25rem; line-height: 1.35; margin: 2.4rem 0 .5rem; }
+  h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.9rem 0 .4rem; }
+  p { margin: .7rem 0; }
+  ul { margin: .7rem 0; padding-left: 1.3rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .92em; background: var(--card); padding: .1em .32em; border-radius: 4px;
+  }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.1rem 0 1.6rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .65rem .75rem; border-bottom: 1px solid var(--rule); }
+  th { background: var(--card); font-weight: 600; }
+  footer {
+    display: flex; flex-wrap: wrap; gap: .4rem 1.1rem;
+    margin-top: 3.5rem; padding-top: 1.2rem;
+    border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem;
+  }
+  footer a { color: var(--accent); }
+  @media (max-width: 480px) {
+    main { padding: 1.5rem 1rem 3rem; }
+    h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<nav class="crumbs">
+  <a href="../">Mergio</a><span>·</span>
+  <a href="../support/">Support</a><span>·</span>
+  <a href="../zh-Hans/privacy/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</nav>
+
+<h1>Mergio Privacy Policy</h1>
+<p class="meta">Applies to: Mergio for iOS, iPadOS, and macOS<br>Effective date: <strong>2026-09-24</strong></p>
+
+<section>
+<h2>1. Who this policy is from</h2>
+<p>Mergio (“we”, “us”) makes the Mergio app for iOS, iPadOS, and macOS. This policy explains what happens to your information when you use Mergio. It is the same policy in every language and every country where the app is available.</p>
+</section>
+
+<section>
+<h2>2. Effective date</h2>
+<p>This policy takes effect on <strong>2026-09-24</strong> and replaces any earlier privacy policy for Mergio.</p>
+</section>
+
+<section>
+<h2>3. Summary</h2>
+<p>Mergio is a local-first Markdown notes app: your notes are ordinary files that stay in folders you choose or in your own iCloud Drive, and Mergio collects nothing about you.</p>
+</section>
+
+<section>
+<h2>4. What data is and is not collected</h2>
+<p><strong>We collect no personal data.</strong> Mergio has no account system and no sign-in. There is no analytics, no crash reporting, no advertising, no third-party SDK, and no server operated by us. Nothing you write, read, or search for is sent to us or to anyone else.</p>
+<p>Mergio keeps a small amount of app settings on your device only — for example your appearance, language, and editor preferences, and which repositories you have opened — so that it can restore them the next time you launch it. Those settings do not leave your device, except through device backups that you control (iCloud Backup or a computer backup).</p>
+<p>Two things in the app are handled by Apple, not by us:</p>
+<ul>
+  <li><strong>iCloud Drive</strong> — if you keep a repository in iCloud Drive, Apple’s iCloud service syncs those files between your devices.</li>
+  <li><strong>In-App Purchase</strong> — the App Store processes payment for Mergio Pro (see section 8).</li>
+</ul>
+<p>Mergio itself makes no network requests of its own, and we never receive your notes.</p>
+</section>
+
+<section>
+<h2>5. Where your notes are stored</h2>
+<p>Your notes are ordinary Markdown (<code>.md</code>) files, and any images you insert are ordinary image files. They live in one of two places:</p>
+<ul>
+  <li><strong>A folder you choose yourself</strong> — picked by you in the system folder picker. Mergio can only read and write inside folders you have opened.</li>
+  <li><strong>Mergio’s own folder in iCloud Drive</strong> — shown in the Files app and in Finder as <strong>iCloud Drive → Mergio</strong>. That folder is in <em>your</em> iCloud account and is synced by Apple. We have no server and no copy of it.</li>
+</ul>
+<p>You can add, switch between, and remove repositories at any time in the app. Removing a repository from Mergio does not delete the folder or anything in it.</p>
+<p>Apple’s own handling of iCloud and App Store data is described in Apple’s privacy policy.</p>
+</section>
+
+<section>
+<h2>6. What Mergio does not do</h2>
+<ul>
+  <li>It does not ask you to create an account or sign in.</li>
+  <li>It does not collect personal information, usage statistics, diagnostics, or crash reports.</li>
+  <li>It does not show advertising or use your data for advertising.</li>
+  <li>It does not track you across apps or websites.</li>
+  <li>It does not include any third-party SDK.</li>
+  <li>It does not send your notes, your file names, or your search terms anywhere.</li>
+  <li>It does not read files you have not chosen: the app is sandboxed and can only reach the folders you have opened and its own folder in iCloud Drive.</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Permissions the system may ask for</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Permission</th><th>When it is requested</th><th>If you decline</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>iCloud</strong> (macOS)</td>
+      <td>The first time Mergio needs its folder in iCloud Drive — for example when you create a repository with “Store in iCloud” turned on. macOS then shows its one-time system consent dialog.</td>
+      <td>Nothing stops working: create the repository in a folder on this Mac, or in a folder you pick yourself. On iPhone and iPad there is no such dialog — if you are not signed in to iCloud, the iCloud Drive location is simply not available.</td>
+    </tr>
+    <tr>
+      <td><strong>Folder access</strong></td>
+      <td>When you add or create a repository and choose a folder in the system picker.</td>
+      <td>That folder is not added and Mergio cannot read it. Everything else keeps working.</td>
+    </tr>
+    <tr>
+      <td><strong>Photos</strong> (iOS / iPadOS)</td>
+      <td>When you press the insert-image button.</td>
+      <td>No image is inserted. iOS shows the system photo picker, which runs outside Mergio: there is no photo-library permission prompt, and Mergio receives only the single image you tap — never your library.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>Mergio does not request access to your camera, microphone, contacts, location, calendars, reminders, health data, or notifications.</p>
+</section>
+
+<section>
+<h2>8. Purchases and subscriptions</h2>
+<p><strong>Mergio Pro</strong> is sold only through Apple’s In-App Purchase, in three forms: a yearly subscription, a monthly subscription, and a one-time Lifetime Unlock.</p>
+<ul>
+  <li><strong>Apple handles the payment.</strong> The charge goes to your Apple Account. We never see or store your payment method, card number, billing address, or Apple Account.</li>
+  <li><strong>Subscriptions renew automatically</strong> unless you cancel at least 24 hours before the end of the current period. The App Store shows the price and the renewal terms before you confirm; prices can vary by region.</li>
+  <li><strong>You can cancel at any time</strong> in your Apple Account subscription settings. The Pro screen in the app has a <strong>Manage Subscription</strong> link that takes you there. Cancelling stops the next renewal, and you keep Pro until the end of the period you have already paid for.</li>
+  <li><strong>Restore Purchases</strong> in the app brings back a purchase you have already made, for example after moving to a new device. <strong>Redeem Code</strong> redeems an Apple offer code.</li>
+  <li><strong>Refunds</strong> are handled by Apple under the App Store terms; we cannot issue them ourselves.</li>
+  <li>Purchases are governed by <strong>Apple’s standard End User License Agreement</strong> (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/internet-services/itunes/dev/stdeula</a>).</li>
+</ul>
+<p>We do not receive your name, email address, or payment details from Apple. The App Store provides developers only with aggregate sales information that does not identify individual customers.</p>
+<p>The free version of Mergio is a complete Markdown editor; it is limited to 3 repositories and 50 notes and folders. <strong>Notes you already have are never locked</strong>: you can always open, edit, export, and delete them.</p>
+</section>
+
+<section>
+<h2>9. Children’s privacy</h2>
+<p>Mergio is a general-purpose notes app and is not directed at children. Because Mergio collects no personal information from anyone, it collects none from children either. There is no account and no profile, and we hold no data about a child that a parent or guardian would need to review or delete. In-App Purchases go through the App Store and are subject to the Apple Account and Family Sharing settings you control.</p>
+</section>
+
+<section>
+<h2>10. Retention and deletion</h2>
+<p>We hold no copy of your notes or your data, so there is nothing on our side to retain or delete.</p>
+<ul>
+  <li><strong>Deleting a note or a folder in Mergio deletes the file</strong> — by default it moves to the system Trash, or it is deleted permanently if you choose that in Settings.</li>
+  <li><strong>Deleting the app does not delete your notes.</strong> They stay in the folders you have opened and in iCloud Drive → Mergio.</li>
+  <li><strong>To remove what Mergio put in iCloud Drive</strong>, use <strong>Settings → Accounts → iCloud Drive → Manage Storage → Delete Data from iCloud</strong>. This deletes everything in the app’s iCloud Drive folder and syncs that deletion to every device signed in to your iCloud account; it cannot be undone. Folders you picked yourself are not affected.</li>
+  <li><strong>To stop using a folder</strong>, remove that repository in the app. The folder and its contents are left exactly as they are.</li>
+  <li><strong>To revoke iCloud access</strong>, turn iCloud Drive off for Mergio in your system settings (System Settings → your name → iCloud on Mac; Settings → your name → iCloud on iPhone and iPad), or simply stop keeping repositories there.</li>
+</ul>
+</section>
+
+<section>
+<h2>11. Changes to this policy</h2>
+<p>If this policy changes, we will update the effective date at the top of this page and describe the change in the app’s release notes. Continuing to use Mergio after a change means you accept the updated policy.</p>
+</section>
+
+<section>
+<h2>12. Contact</h2>
+<p>If you have any question about this policy or about how Mergio handles privacy, email <a href="mailto:zyiran929@gmail.com">zyiran929@gmail.com</a>. This is also the address behind the in-app Support button. We read every message and reply as soon as we can.</p>
+</section>
+
+<footer>
+  <a href="../">Mergio</a>
+  <a href="../support/">Support</a>
+  <a href="../zh-Hans/privacy/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+  <a href="mailto:zyiran929@gmail.com">zyiran929@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

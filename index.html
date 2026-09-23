@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mergio — Local-first Markdown notes for iPhone, iPad and Mac</title>
+<meta name="description" content="Mergio is a local-first Markdown notes app for iOS, iPadOS and macOS. Your notes stay in folders you choose or in your own iCloud Drive.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5b5b60;
+    --rule: #e4e4e9;
+    --card: #f6f6f8;
+    --accent: #0a5fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131316;
+      --fg: #ececf0;
+      --muted: #a3a3ab;
+      --rule: #2d2d33;
+      --card: #1c1c21;
+      --accent: #6fa8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 .6rem; letter-spacing: -.01em; }
+  .tagline { font-size: 1.15rem; margin: 0 0 1.8rem; }
+  p { margin: .8rem 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .92em; background: var(--card); padding: .1em .32em; border-radius: 4px;
+  }
+  .cards { display: grid; gap: .9rem; margin: 2.2rem 0 0; }
+  .card {
+    display: block; padding: 1.05rem 1.2rem;
+    border: 1px solid var(--rule); border-radius: 12px;
+    background: var(--card); text-decoration: none; color: inherit;
+  }
+  .card strong { display: block; font-size: 1.05rem; color: var(--accent); }
+  .card span { display: block; color: var(--muted); font-size: .92rem; margin-top: .15rem; }
+  .lang { margin-top: 2.2rem; color: var(--muted); font-size: .95rem; }
+  a { color: var(--accent); }
+  footer {
+    display: flex; flex-wrap: wrap; gap: .4rem 1.1rem;
+    margin-top: 3.5rem; padding-top: 1.2rem;
+    border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem;
+  }
+  @media (max-width: 480px) {
+    main { padding: 2.2rem 1rem 3rem; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Mergio</h1>
+<p class="tagline">A local-first Markdown notes app for iPhone, iPad, and Mac.</p>
+
+<p>Mergio keeps your notes as ordinary <code>.md</code> files: in a folder you choose yourself, or in Mergio’s own folder in your iCloud Drive. There is no account, no analytics, and no developer server — your notes stay yours.</p>
+
+<div class="cards">
+  <a class="card" href="privacy/">
+    <strong>Privacy Policy</strong>
+    <span>What Mergio does with your information — and what it never does.</span>
+  </a>
+  <a class="card" href="support/">
+    <strong>Support</strong>
+    <span>Frequently asked questions, purchases and subscriptions, and how to reach us.</span>
+  </a>
+</div>
+
+<p class="lang">Simplified Chinese: <a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></p>
+
+<footer>
+  <a href="privacy/">Privacy Policy</a>
+  <a href="support/">Support</a>
+  <a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+  <a href="mailto:zyiran929@gmail.com">zyiran929@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
