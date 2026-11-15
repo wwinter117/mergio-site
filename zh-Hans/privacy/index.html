@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mergio 隐私政策</title>
 <meta name="description" content="Mergio 隐私政策。Mergio 是 iOS、iPadOS 与 macOS 上的本地优先 Markdown 笔记应用，不收集任何个人数据。">
+<link rel="canonical" href="https://owliai.com/zh/mergio/privacy">
 <style>
   :root {
     color-scheme: light dark;
@@ -76,7 +77,7 @@
 </nav>
 
 <h1>Mergio 隐私政策</h1>
-<p class="meta">适用产品：Mergio（iOS / iPadOS / macOS）<br>生效日期：<strong>2026-09-24</strong></p>
+<p class="meta">适用产品：Mergio（iOS / iPadOS / macOS）<br>生效日期：<strong>2026-11-09</strong></p>
 
 <section>
 <h2>1. 这份政策来自谁</h2>
@@ -85,24 +86,24 @@
 
 <section>
 <h2>2. 生效日期</h2>
-<p>本政策自 <strong>2026-09-24</strong> 起生效，并取代此前针对 Mergio 的任何隐私政策。</p>
+<p>本政策自 <strong>2026-11-09</strong> 起生效，并取代此前针对 Mergio 的任何隐私政策。</p>
 </section>
 
 <section>
 <h2>3. 一句话</h2>
-<p>Mergio 是一个本地优先的 Markdown 笔记应用：你的笔记是普通文件，只存在你自己选择的文件夹或你自己的 iCloud 云盘里，我们不收集你的任何信息。</p>
+<p>Mergio 是一个本地优先的 Markdown 笔记应用：你的笔记是普通文件，只存在你自己选择的文件夹或你自己的 iCloud 云盘里（除非你选择推送到自己的 Git 服务器），我们不收集你的任何信息。</p>
 </section>
 
 <section>
 <h2>4. 我们收集什么、不收集什么</h2>
-<p><strong>我们不收集任何个人数据。</strong> Mergio 没有账号体系，也不需要登录；没有使用统计、没有崩溃上报、没有广告、没有第三方 SDK，也没有由我们运营的服务器。你写下、读过、搜索过的任何内容，都不会发送给我们或任何其他人。</p>
-<p>Mergio 只在你的设备上保存少量应用设置 —— 例如外观、语言、编辑器偏好，以及你打开过哪些仓库 —— 以便下次启动时恢复。这些设置不会离开你的设备，唯一的例外是你自己掌控的设备备份（iCloud 备份或电脑备份）。</p>
+<p><strong>我们不收集任何个人数据。</strong> Mergio 没有自己的账号体系，使用 Mergio 也不需要登录；没有使用统计、没有崩溃上报、没有广告、没有统计或广告 SDK，也没有由我们运营的服务器。你写下、读过、搜索过的内容都不会发送给我们；只有你把仓库放在 iCloud 云盘，或者选择推送到某台 Git 服务器时，才会到达第三方（见第 5 节）。</p>
+<p>Mergio 只在你的设备上保存少量应用设置 —— 例如外观、语言、编辑器偏好，以及你打开过哪些仓库 —— 以便下次启动时恢复。这些设置不会离开你的设备，例外是你创建的自定义主题（见下面的 iCloud 云盘）和你自己掌控的设备备份（iCloud 备份或电脑备份）。</p>
 <p>有两件事由 Apple 处理，不由我们处理：</p>
 <ul>
-  <li><strong>iCloud 云盘</strong>：如果你把仓库放在 iCloud 云盘里，是 Apple 的 iCloud 服务在你的设备之间同步这些文件；</li>
+  <li><strong>iCloud 云盘</strong>：如果你把仓库放在 iCloud 云盘里，是 Apple 的 iCloud 服务在你的设备之间同步这些文件和你创建的自定义主题；</li>
   <li><strong>App 内购买</strong>：Mergio Pro 的付款由 App Store 处理（见第 8 节）。</li>
 </ul>
-<p>Mergio 自身不发起任何网络请求，我们也从不会收到你的笔记。</p>
+<p>Mergio 只在三种情况下联网：笔记用网址引用了图片；你使用 Git 远端或登录 Git 服务；以及仓库托管在 GitHub 或 GitLab 上时，显示提交作者的头像（见第 5 节）。我们从不会收到你的笔记。</p>
 </section>
 
 <section>
@@ -113,18 +114,23 @@
   <li><strong>Mergio 在 iCloud 云盘里的专属文件夹</strong>：在「文件」App 与访达里显示为 <strong>iCloud 云盘 → Mergio</strong>。它在<em>你自己的</em> iCloud 账户里，由 Apple 同步。我们没有服务器，也没有它的任何副本。</li>
 </ul>
 <p>你可以随时在 App 内添加、切换、移除仓库。把某个仓库从 Mergio 里移除，不会删除那个文件夹或里面的任何内容。</p>
+<p><strong>Git 远端（可选）。</strong> Mergio 只在你添加远端、克隆、获取、拉取、推送或登录时才连接 Git 服务器，并且是从你的设备直接连接你选择的服务器，例如 GitHub、GitLab 或你自己的服务器。获取、拉取或推送时，那台服务器会收发仓库内容，包括笔记、文件名、提交说明，以及你填写的作者姓名和邮箱。这些数据不经过我们；那个服务如何处理它收到的内容，适用它自己的隐私政策。</p>
+<p><strong>Git 凭据。</strong> 访问令牌、GitHub 登录令牌和 SSH 私钥存放在这台设备的钥匙串里，不会同步到你的其他设备，也不能恢复到别的设备，我们也从不会收到。令牌只发给添加它时对应的服务器；SSH 私钥不会离开你的设备。登录 GitHub 是在 GitHub 自己的页面上完成的，Mergio 看不到你的密码。</p>
+<p><strong>提交作者的头像。</strong> 仓库的远端在 GitHub 或 GitLab 上时，Mergio 会向这同一个服务获取每位提交作者的头像：从你的设备直接发给该服务，GitHub 发的是仓库名和屏幕上的那些提交，GitLab 发的是这些提交里记录的作者邮箱。不会去问其他服务（例如 Gravatar）。可以在「设置 → 版本控制 → 显示 GitHub 和 GitLab 的头像」里关掉，关掉后作者显示名字的首字。</p>
+<p><strong>保存在这台设备上的旧版本。</strong> 在没有开启 Git 版本控制的仓库里，Mergio 会把笔记的旧版本保存在它自己在这台设备上的文件夹里，方便你对比和恢复。旧版本保留 30 天，不会同步到你的其他设备，也不会发送到任何地方。可以随时在「设置 → 通用 → 版本历史 → 清除」里删除。</p>
+<p><strong>分享给 Mergio 的内容。</strong> 在别的 App 里用「分享」把文字、链接或图片发给 Mergio 时，它们先放在这台设备上一个只有 Mergio 和它的分享扩展能读的文件夹里，等 Mergio 把它们存成你所选仓库里的笔记。分享扩展也会在那里记下你的仓库名称，用来让你选择存到哪个仓库。</p>
 <p>Apple 自己对 iCloud 与 App Store 数据的处理，见 Apple 的隐私政策。</p>
 </section>
 
 <section>
 <h2>6. Mergio 不做的事</h2>
 <ul>
-  <li>不要你注册账号，也不要你登录；</li>
+  <li>不要你注册 Mergio 账号，也不要你登录；只有连接你自己选的 Git 服务时，才需要登录那个服务；</li>
   <li>不收集个人信息、使用统计、诊断数据或崩溃报告；</li>
   <li>不展示广告，也不用你的数据做广告；</li>
   <li>不跨 App 或网站追踪你；</li>
-  <li>不包含任何第三方 SDK；</li>
-  <li>不把你的笔记、文件名或搜索词发送到任何地方；</li>
+  <li>不包含统计、广告或崩溃上报 SDK；</li>
+  <li>不把你的笔记、文件名或搜索词发送给我们；笔记和文件名只有放在 iCloud 云盘的仓库里，或者你推送到自己选的 Git 服务器时，才会离开设备；</li>
   <li>不读取你没有选择的文件：App 是沙盒化的，只能访问你打开过的文件夹与它自己在 iCloud 云盘里的文件夹。</li>
 </ul>
 </section>
@@ -152,10 +158,20 @@
       <td>你按下插入图片那颗键时。</td>
       <td>不会插入图片。iOS 弹出的是系统照片选择器，它在 Mergio 之外运行：没有相册权限弹窗，Mergio 只会拿到你点选的那一张图，永远拿不到整个图库。</td>
     </tr>
+    <tr>
+      <td><strong>相机</strong>（iOS / iPadOS）</td>
+      <td>你在插入图片那颗键里选择拍照或扫描文稿时。</td>
+      <td>不能拍照或扫描。其它功能一切照常。</td>
+    </tr>
+    <tr>
+      <td><strong>本地网络</strong></td>
+      <td>你使用的仓库在本地网络的 Git 服务器上时。</td>
+      <td>Mergio 连不上那台服务器。其它功能一切照常。</td>
+    </tr>
   </tbody>
 </table>
 </div>
-<p>Mergio 不请求相机、麦克风、通讯录、位置、日历、提醒事项、健康数据或通知权限。</p>
+<p>Mergio 不请求麦克风、通讯录、位置、日历、提醒事项、健康数据或通知权限。</p>
 </section>
 
 <section>
@@ -170,7 +186,7 @@
   <li>购买行为适用 <strong>Apple 的标准最终用户许可协议</strong>（<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/internet-services/itunes/dev/stdeula</a>）。</li>
 </ul>
 <p>我们不会从 Apple 那里得到你的姓名、邮箱或付款信息；App Store 只向开发者提供无法识别到个人的汇总销售信息。</p>
-<p>免费版 Mergio 是一个完整的 Markdown 编辑器，只是有数量上限：最多 3 个仓库、50 篇笔记与文件夹。<strong>你已经写下的笔记永远不会被锁住</strong>：随时可以打开、编辑、导出、删除。</p>
+<p>免费版 Mergio 是一个完整的 Markdown 编辑器，只是有数量上限：最多 3 个仓库、500 篇笔记与文件夹。<strong>你已经写下的笔记永远不会被锁住</strong>：随时可以打开、编辑、导出、删除。</p>
 </section>
 
 <section>
@@ -184,8 +200,10 @@
 <ul>
   <li><strong>在 Mergio 里删除笔记或文件夹就是删除文件</strong> —— 默认移到系统废纸篓，也可以在设置里选择永久删除；</li>
   <li><strong>删除 App 不会删除你的笔记</strong>：它们仍在你打开过的文件夹里，以及「iCloud 云盘 → Mergio」里；</li>
-  <li><strong>要清掉 Mergio 放进 iCloud 云盘的内容</strong>：用 <strong>设置 → 账户 → iCloud 云盘 → 管理存储空间 → 从 iCloud 中删除数据</strong>。它会删除 App 在 iCloud 云盘文件夹里的全部内容，并同步到你登录同一 iCloud 账户的所有设备，且无法撤销；你自己选择的文件夹不受影响；</li>
+  <li><strong>要清掉 Mergio 放进 iCloud 云盘的内容</strong>：用 <strong>设置 → iCloud → 管理存储空间 → 从 iCloud 中删除数据</strong>。它会删除 App 在 iCloud 云盘文件夹里的全部内容，并同步到你登录同一 iCloud 账户的所有设备，且无法撤销；你自己选择的文件夹不受影响；</li>
   <li><strong>要停止使用某个文件夹</strong>：在 App 内移除那个仓库即可，磁盘上的文件夹与内容原样保留；</li>
+  <li><strong>要删除这台设备上保存的旧版本</strong>：到「设置 → 通用 → 版本历史」里点「清除」。超过 30 天的旧版本会自动删除；</li>
+  <li><strong>要移除 Git 凭据</strong>：到「设置 → 版本控制 → Git 设置」里移除。要删除已经推送的内容，请在那个 Git 服务上删除，我们无法代你操作；</li>
   <li><strong>要收回 iCloud 访问权</strong>：在系统设置里为 Mergio 关闭 iCloud 云盘（Mac 上是「系统设置 → 你的名字 → iCloud」，iPhone / iPad 上是「设置 → 你的名字 → iCloud」），或者干脆不再把仓库放在那里。</li>
 </ul>
 </section>
@@ -201,6 +219,7 @@
 </section>
 
 <footer>
+  <a href="https://owliai.com/zh/mergio/privacy">OwliAI</a>
   <a href="../">Mergio</a>
   <a href="../support/">支持</a>
   <a href="../../privacy/" hreflang="en" lang="en">English</a>
