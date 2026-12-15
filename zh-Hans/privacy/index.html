@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mergio 隐私政策</title>
-<meta name="description" content="Mergio 隐私政策。Mergio 是 iOS、iPadOS 与 macOS 上的本地优先 Markdown 笔记应用，不收集任何个人数据。">
+<meta name="description" content="Mergio 隐私政策。Mergio 是 iOS、iPadOS 与 macOS 上的本地优先 Markdown 笔记应用，不收集你的笔记或个人身份信息。">
 <link rel="canonical" href="https://owliai.com/zh/mergio/privacy">
 <style>
   :root {
@@ -77,7 +77,7 @@
 </nav>
 
 <h1>Mergio 隐私政策</h1>
-<p class="meta">适用产品：Mergio（iOS / iPadOS / macOS）<br>生效日期：<strong>2026-11-09</strong></p>
+<p class="meta">适用产品：Mergio（iOS / iPadOS / macOS）<br>生效日期：<strong>2026-12-06</strong></p>
 
 <section>
 <h2>1. 这份政策来自谁</h2>
@@ -86,37 +86,38 @@
 
 <section>
 <h2>2. 生效日期</h2>
-<p>本政策自 <strong>2026-11-09</strong> 起生效，并取代此前针对 Mergio 的任何隐私政策。</p>
+<p>本政策自 <strong>2026-12-06</strong> 起生效，并取代此前针对 Mergio 的任何隐私政策。</p>
 </section>
 
 <section>
 <h2>3. 一句话</h2>
-<p>Mergio 是一个本地优先的 Markdown 笔记应用：你的笔记是普通文件，只存在你自己选择的文件夹或你自己的 iCloud 云盘里（除非你选择推送到自己的 Git 服务器），我们不收集你的任何信息。</p>
+<p>Mergio 是一个本地优先的 Markdown 笔记应用。笔记是普通文件，保存在你的设备或 iCloud 云盘中。你也可以把它们推送到自己选择的 Git 服务器。Mergio 不收集你的笔记。</p>
 </section>
 
 <section>
 <h2>4. 我们收集什么、不收集什么</h2>
-<p><strong>我们不收集任何个人数据。</strong> Mergio 没有自己的账号体系，使用 Mergio 也不需要登录；没有使用统计、没有崩溃上报、没有广告、没有统计或广告 SDK，也没有由我们运营的服务器。你写下、读过、搜索过的内容都不会发送给我们；只有你把仓库放在 iCloud 云盘，或者选择推送到某台 Git 服务器时，才会到达第三方（见第 5 节）。</p>
+<p><strong>我们不收集你的笔记或个人身份信息。</strong> Mergio 没有自己的账号体系，使用 Mergio 也不需要登录；没有行为分析、没有崩溃上报、没有广告，也没有由我们运营的服务器。你写下、读过、搜索过的内容都不会发送给我们；只有你把仓库放在 iCloud 云盘，或者选择推送到某台 Git 服务器时，才会到达第三方（见第 5 节）。</p>
 <p>Mergio 只在你的设备上保存少量应用设置 —— 例如外观、语言、编辑器偏好，以及你打开过哪些仓库 —— 以便下次启动时恢复。这些设置不会离开你的设备，例外是你创建的自定义主题（见下面的 iCloud 云盘）和你自己掌控的设备备份（iCloud 备份或电脑备份）。</p>
 <p>有两件事由 Apple 处理，不由我们处理：</p>
 <ul>
   <li><strong>iCloud 云盘</strong>：如果你把仓库放在 iCloud 云盘里，是 Apple 的 iCloud 服务在你的设备之间同步这些文件和你创建的自定义主题；</li>
-  <li><strong>App 内购买</strong>：Mergio Pro 的付款由 App Store 处理（见第 8 节）。</li>
+  <li><strong>App 内购买</strong>：Mergio Pro 的付款由 App Store 处理；我们另使用第三方订阅统计服务 <strong>RevenueCat</strong> 记录匿名的购买与订阅状态（见第 8 节）。</li>
 </ul>
-<p>Mergio 只在三种情况下联网：笔记用网址引用了图片；你使用 Git 远端或登录 Git 服务；以及仓库托管在 GitHub 或 GitLab 上时，显示提交作者的头像（见第 5 节）。我们从不会收到你的笔记。</p>
+<p>Mergio 只在四种情况下联网：笔记用网址引用了图片；你使用 Git 远端或登录 Git 服务；仓库托管在 GitHub 或 GitLab 上时显示提交作者的头像（见第 5 节）；以及你打开 Pro 购买页面、完成购买、恢复购买或兑换代码时，与 App Store 和 RevenueCat 同步匿名购买状态（见第 8 节）。我们从不会收到你的笔记。</p>
 </section>
 
 <section>
 <h2>5. 你的笔记存在哪里</h2>
-<p>你的笔记是普通的 Markdown（<code>.md</code>）文件，插入的图片也是普通的图片文件。它们只会存在于两个地方之一：</p>
+<p>你的笔记是普通的 Markdown（<code>.md</code>）文件，插入的图片也是普通的图片文件。仓库可以存放在以下位置。</p>
 <ul>
+  <li><strong>Mergio 的本机 App 存储</strong>。在 iPhone 和 iPad 上，可以在「文件」App 的 <strong>我的 iPhone → Mergio</strong> 或 <strong>我的 iPad → Mergio</strong> 找到。Mac 的内置示例仓库存放在 App 容器中。</li>
   <li><strong>你自己选择的文件夹</strong>：由你在系统文件夹选择器里明确挑选。Mergio 只能在你打开过的文件夹内读写；</li>
   <li><strong>Mergio 在 iCloud 云盘里的专属文件夹</strong>：在「文件」App 与访达里显示为 <strong>iCloud 云盘 → Mergio</strong>。它在<em>你自己的</em> iCloud 账户里，由 Apple 同步。我们没有服务器，也没有它的任何副本。</li>
 </ul>
 <p>你可以随时在 App 内添加、切换、移除仓库。把某个仓库从 Mergio 里移除，不会删除那个文件夹或里面的任何内容。</p>
 <p><strong>Git 远端（可选）。</strong> Mergio 只在你添加远端、克隆、获取、拉取、推送或登录时才连接 Git 服务器，并且是从你的设备直接连接你选择的服务器，例如 GitHub、GitLab 或你自己的服务器。获取、拉取或推送时，那台服务器会收发仓库内容，包括笔记、文件名、提交说明，以及你填写的作者姓名和邮箱。这些数据不经过我们；那个服务如何处理它收到的内容，适用它自己的隐私政策。</p>
 <p><strong>Git 凭据。</strong> 访问令牌、GitHub 登录令牌和 SSH 私钥存放在这台设备的钥匙串里，不会同步到你的其他设备，也不能恢复到别的设备，我们也从不会收到。令牌只发给添加它时对应的服务器；SSH 私钥不会离开你的设备。登录 GitHub 是在 GitHub 自己的页面上完成的，Mergio 看不到你的密码。</p>
-<p><strong>提交作者的头像。</strong> 仓库的远端在 GitHub 或 GitLab 上时，Mergio 会向这同一个服务获取每位提交作者的头像：从你的设备直接发给该服务，GitHub 发的是仓库名和屏幕上的那些提交，GitLab 发的是这些提交里记录的作者邮箱。不会去问其他服务（例如 Gravatar）。可以在「设置 → 版本控制 → 显示 GitHub 和 GitLab 的头像」里关掉，关掉后作者显示名字的首字。</p>
+<p><strong>提交作者的头像。</strong> 如果仓库托管在 GitHub 或 GitLab，Mergio 会从你的设备直接向该服务请求提交作者的头像。发给 GitHub 的请求会带上仓库名和当前显示的提交。如果你没有连接 GitHub 账户，查询共同作者头像时还可能将提交记录中的共同作者邮箱发送到 GitHub 的公开提交搜索接口。GitLab 的查询使用提交记录中的作者邮箱。你可以在「设置 → 版本控制 → 显示 GitHub 和 GitLab 的头像」中关闭这些请求。</p>
 <p><strong>保存在这台设备上的旧版本。</strong> 在没有开启 Git 版本控制的仓库里，Mergio 会把笔记的旧版本保存在它自己在这台设备上的文件夹里，方便你对比和恢复。旧版本保留 30 天，不会同步到你的其他设备，也不会发送到任何地方。可以随时在「设置 → 通用 → 版本历史 → 清除」里删除。</p>
 <p><strong>分享给 Mergio 的内容。</strong> 在别的 App 里用「分享」把文字、链接或图片发给 Mergio 时，它们先放在这台设备上一个只有 Mergio 和它的分享扩展能读的文件夹里，等 Mergio 把它们存成你所选仓库里的笔记。分享扩展也会在那里记下你的仓库名称，用来让你选择存到哪个仓库。</p>
 <p>Apple 自己对 iCloud 与 App Store 数据的处理，见 Apple 的隐私政策。</p>
@@ -126,10 +127,10 @@
 <h2>6. Mergio 不做的事</h2>
 <ul>
   <li>不要你注册 Mergio 账号，也不要你登录；只有连接你自己选的 Git 服务时，才需要登录那个服务；</li>
-  <li>不收集个人信息、使用统计、诊断数据或崩溃报告；</li>
+  <li>不收集个人身份信息、编辑行为统计、诊断数据或崩溃报告；</li>
   <li>不展示广告，也不用你的数据做广告；</li>
   <li>不跨 App 或网站追踪你；</li>
-  <li>不包含统计、广告或崩溃上报 SDK；</li>
+  <li>不包含广告、跨站追踪或崩溃上报 SDK（除第 8 节说明的 RevenueCat 匿名购买状态统计外，不集成其他分析 SDK）；</li>
   <li>不把你的笔记、文件名或搜索词发送给我们；笔记和文件名只有放在 iCloud 云盘的仓库里，或者你推送到自己选的 Git 服务器时，才会离开设备；</li>
   <li>不读取你没有选择的文件：App 是沙盒化的，只能访问你打开过的文件夹与它自己在 iCloud 云盘里的文件夹。</li>
 </ul>
@@ -160,8 +161,8 @@
     </tr>
     <tr>
       <td><strong>相机</strong>（iOS / iPadOS）</td>
-      <td>你在插入图片那颗键里选择拍照或扫描文稿时。</td>
-      <td>不能拍照或扫描。其它功能一切照常。</td>
+      <td>你在插入图片菜单中选择「拍照」「扫描文稿」或「扫描文本」时。</td>
+      <td>无法使用相机拍照、扫描文稿或扫描文本。其他功能照常使用。</td>
     </tr>
     <tr>
       <td><strong>本地网络</strong></td>
@@ -185,21 +186,22 @@
   <li><strong>退款由 Apple 按 App Store 条款处理</strong>，我们无法自行退款。</li>
   <li>购买行为适用 <strong>Apple 的标准最终用户许可协议</strong>（<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/internet-services/itunes/dev/stdeula</a>）。</li>
 </ul>
-<p>我们不会从 Apple 那里得到你的姓名、邮箱或付款信息；App Store 只向开发者提供无法识别到个人的汇总销售信息。</p>
-<p>免费版 Mergio 是一个完整的 Markdown 编辑器，只是有数量上限：最多 3 个仓库、500 篇笔记与文件夹。<strong>你已经写下的笔记永远不会被锁住</strong>：随时可以打开、编辑、导出、删除。</p>
+<p><strong>订阅与收入统计（RevenueCat）。</strong> 当你打开 Pro 购买页面、完成购买、恢复购买、兑换代码，或以已购 Pro 身份启动应用时，Mergio 会通过 <strong>RevenueCat</strong>（由 RevenueCat, Inc. 提供）同步来自 App Store 的交易凭据、商品与订阅状态，以及由 SDK 在本地随机生成的匿名应用标识符（App User ID）。这些数据<strong>不与你的个人身份关联</strong>，<strong>不用于跨 App 或网站追踪</strong>，仅用于统计订阅与买断的收入、续订与退款情况；Mergio 不会向 RevenueCat 发送你的笔记、文件名、邮箱或付款信息。详情见 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私政策</a>。</p>
+<p>我们不会从 Apple 或 RevenueCat 那里得到你的姓名、邮箱或付款信息。</p>
+<p>免费版不限笔记和文件夹数量，最多可使用两个工作区。<strong>已有笔记始终可以访问</strong>，可以随时打开、编辑、导出和删除。</p>
 </section>
 
 <section>
 <h2>9. 儿童隐私</h2>
-<p>Mergio 是通用笔记应用，不面向儿童。由于 Mergio 不向任何人收集个人信息，也就不会收集儿童的个人信息。这里没有账号、没有个人资料，我们这边也没有任何需要家长查阅或删除的数据。App 内购买通过 App Store 完成，受你控制的 Apple 账户与「家人共享」设置约束。</p>
+<p>Mergio 是通用笔记应用，不面向儿童。我们不收集任何人的个人身份信息，也不会收集儿童的个人身份信息。这里没有账号、没有个人资料，我们这边也没有任何需要家长查阅或删除的个人档案。App 内购买通过 App Store 完成，受你控制的 Apple 账户与「家人共享」设置约束。</p>
 </section>
 
 <section>
 <h2>10. 保留与删除</h2>
-<p>我们这边不保存你的笔记或数据的任何副本，因此没有需要保留或删除的东西。</p>
+<p>我们这边不保存你的笔记或个人档案的任何副本（RevenueCat 仅保存用于订阅统计的匿名交易记录，见第 8 节）。</p>
 <ul>
   <li><strong>在 Mergio 里删除笔记或文件夹就是删除文件</strong> —— 默认移到系统废纸篓，也可以在设置里选择永久删除；</li>
-  <li><strong>删除 App 不会删除你的笔记</strong>：它们仍在你打开过的文件夹里，以及「iCloud 云盘 → Mergio」里；</li>
+  <li><strong>在 iPhone 和 iPad 上，删除 Mergio 会一并删除 App 本机容器内的仓库，包括笔记和附件。</strong> 位于 iCloud 云盘或其他容器外位置的仓库仍保存在原处。删除 Mergio 前，在「文件」App 中打开 <strong>我的 iPhone → Mergio</strong> 或 <strong>我的 iPad → Mergio</strong>，将整个仓库文件夹连同附件复制到 Mergio 本机容器外，例如 iCloud 云盘里的一个文件夹。打开副本，确认笔记和附件都在。</li>
   <li><strong>要清掉 Mergio 放进 iCloud 云盘的内容</strong>：用 <strong>设置 → iCloud → 管理存储空间 → 从 iCloud 中删除数据</strong>。它会删除 App 在 iCloud 云盘文件夹里的全部内容，并同步到你登录同一 iCloud 账户的所有设备，且无法撤销；你自己选择的文件夹不受影响；</li>
   <li><strong>要停止使用某个文件夹</strong>：在 App 内移除那个仓库即可，磁盘上的文件夹与内容原样保留；</li>
   <li><strong>要删除这台设备上保存的旧版本</strong>：到「设置 → 通用 → 版本历史」里点「清除」。超过 30 天的旧版本会自动删除；</li>

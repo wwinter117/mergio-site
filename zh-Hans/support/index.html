@@ -84,12 +84,16 @@
 <p>如果你想从零开始，改选 <strong>「新建仓库…」</strong>：给仓库起个名字，选择它放在 iCloud 云盘里（打开「存储到 iCloud」）还是这台设备上（关闭），Mergio 会把文件夹建好。</p>
 
 <h3>我的笔记存在哪里？在 App 之外怎么找到它们？</h3>
-<p>笔记是普通的 <code>.md</code> 文件，只会在两个地方之一：</p>
+<p>笔记是普通的 `.md` 文件，可以在仓库所在的文件夹里找到。</p>
 <ul>
+  <li>在 iPhone 和 iPad 上，本机 App 存储中的仓库可在「文件」App 的 <strong>我的 iPhone → Mergio</strong> 或 <strong>我的 iPad → Mergio</strong> 找到；</li>
   <li>你自己打开的文件夹；</li>
   <li><strong>iCloud 云盘 → Mergio</strong> —— iPhone 与 iPad 上在「文件」App 里（浏览 → iCloud 云盘 → Mergio），Mac 上在访达里。</li>
 </ul>
 <p>它们没有被藏进某个数据库：你可以用任何别的 App 打开、复制、备份或移动这些文件。如果把仓库放在 iCloud 云盘里，Apple 会在你的设备之间同步这个文件夹，于是 iPhone、iPad、Mac 上看到的是同一批笔记。</p>
+
+<h3>删除 App 前，怎么备份本机仓库？</h3>
+<p><strong>在 iPhone 和 iPad 上，删除 Mergio 会一并删除 App 本机容器内的仓库，包括笔记和附件。</strong> 位于 iCloud 云盘或其他容器外位置的仓库仍保存在原处。删除 Mergio 前，在「文件」App 中打开 <strong>我的 iPhone → Mergio</strong> 或 <strong>我的 iPad → Mergio</strong>，将整个仓库文件夹连同附件复制到 Mergio 本机容器外，例如 iCloud 云盘里的一个文件夹。打开副本，确认笔记和附件都在。</p>
 
 <h3>怎么插入图片？图片存到哪儿？</h3>
 <p>把光标放到要插图的位置，按格式栏里的图片按钮。iPhone 与 iPad 上会弹出系统照片选择器；Mac 上会弹出文件面板，让你挑磁盘上的图片。你也可以直接从剪贴板粘贴一张图。</p>
@@ -97,8 +101,8 @@
 <p>iPhone 与 iPad 上的照片选择器在 Mergio 之外运行：不会请求相册权限，Mergio 只会拿到你点选的那一张图。</p>
 
 <h3>免费版包含什么？到达上限之后会怎样？</h3>
-<p>免费版就是完整的编辑器 —— Markdown 编辑与实时预览、iCloud 同步、导出 —— 只是对“能装多少”有上限：最多 <strong>3 个仓库</strong>、<strong>500 篇笔记与文件夹</strong>（合计）。</p>
-<p>到达上限后，Mergio 不再新建仓库、笔记或文件夹，并给出 <strong>Mergio Pro</strong> 的选项。<strong>你已经有的东西一样都不会被锁住</strong>：每一篇已有笔记照样能打开、能编辑、能导出、能删除。删到上限以内，就又能新建了。Pro —— 按年订阅、按月订阅或一次买断的「终身解锁」—— 会取消这两条上限。</p>
+<p>App Store 免费版支持<strong>无限笔记和文件夹</strong>，最多可使用<strong>两个工作区</strong>，并包含 Markdown 编辑、实时预览、iCloud 同步、导出、本地 Git 和克隆。</p>
+<p>Mergio Pro 提供无限工作区、Git 远端推送／拉取／获取、全部精选主题与完整外观定制、CSS 片段，以及自定义 iPhone 和 iPad 键盘工具栏。达到工作区上限后，已有笔记仍可以打开、编辑、导出和删除。</p>
 
 <h3>怎么恢复购买？</h3>
 <p>iPhone / iPad 上打开 <strong>设置 → 关于 → Pro</strong>，Mac 上从菜单栏 <strong>Mergio → Mergio Pro…</strong> 打开，按 <strong>「恢复购买」</strong>。请确认这台设备登录的是当初购买 Mergio Pro 时用的那个 Apple 账户：购买属于 Apple 账户，不属于 App。重装 App 或换新设备之后，同样可以这样恢复。</p>
@@ -112,7 +116,7 @@
 <p>拒绝它 —— 或者你根本没有登录 iCloud —— 都不会影响使用：Mergio 会说明情况，并请你换一个位置；把仓库放在本机文件夹或你自选的文件夹里，其它体验完全一样。iPhone 与 iPad 上没有这个同意框：没有 iCloud 时，「iCloud 云盘」这个位置只是不可选。</p>
 
 <h3>Mergio 会收集数据吗？</h3>
-<p>不会。没有账号、没有使用统计、没有崩溃上报、没有广告、没有统计或广告 SDK，也没有开发者运营的服务器。你的笔记只会经由你自己的 iCloud 云盘，或者在你推送到自己选的 Git 服务器时离开设备。细节见<a href="../privacy/">隐私政策</a>。</p>
+<p>我们不收集你的笔记或个人身份信息。没有账号、没有行为分析、没有崩溃上报、没有广告，也没有开发者运营的服务器。涉及 Mergio Pro 购买与订阅时，仅通过 <strong>RevenueCat</strong> 记录匿名的 App Store 购买与订阅状态（不与个人身份关联，也不用于跨 App 追踪）。你的笔记只会经由你自己的 iCloud 云盘，或者在你推送到自己选的 Git 服务器时离开设备。细节见<a href="../privacy/">隐私政策</a>。</p>
 
 <h3>怎么联系支持？</h3>
 <p>发邮件到 <a href="mailto:zyiran929@gmail.com">zyiran929@gmail.com</a>。如果写清你做了什么、期待什么、实际发生了什么，会很有帮助；也欢迎附上截图。你也可以用 <strong>设置 → 关于 → 「反馈」</strong>（Mac 上是 <strong>帮助 → 反馈</strong>），它会打开一封已经填好版本号的邮件 —— 版本号是我们最先需要的信息，这样能省一轮往返。</p>

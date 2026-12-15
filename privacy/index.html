@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mergio Privacy Policy</title>
-<meta name="description" content="Privacy policy for Mergio, a local-first Markdown notes app for iOS, iPadOS and macOS. Mergio collects no personal data.">
+<meta name="description" content="Privacy policy for Mergio, a local-first Markdown notes app for iOS, iPadOS and macOS. Mergio does not collect your notes or personal identity information.">
 <link rel="canonical" href="https://owliai.com/mergio/privacy">
 <style>
   :root {
@@ -78,7 +78,7 @@
 </nav>
 
 <h1>Mergio Privacy Policy</h1>
-<p class="meta">Applies to: Mergio for iOS, iPadOS, and macOS<br>Effective date: <strong>2026-11-09</strong></p>
+<p class="meta">Applies to: Mergio for iOS, iPadOS, and macOS<br>Effective date: <strong>2026-12-06</strong></p>
 
 <section>
 <h2>1. Who this policy is from</h2>
@@ -87,37 +87,38 @@
 
 <section>
 <h2>2. Effective date</h2>
-<p>This policy takes effect on <strong>2026-11-09</strong> and replaces any earlier privacy policy for Mergio.</p>
+<p>This policy takes effect on <strong>2026-12-06</strong> and replaces any earlier privacy policy for Mergio.</p>
 </section>
 
 <section>
 <h2>3. Summary</h2>
-<p>Mergio is a local-first Markdown notes app: your notes are ordinary files that stay in folders you choose or in your own iCloud Drive (unless you choose to push them to a Git server), and Mergio collects nothing about you.</p>
+<p>Mergio is a local-first Markdown notes app. Your notes are ordinary files stored on your device or in your iCloud Drive. You can also push them to a Git server you choose. Mergio does not collect your notes.</p>
 </section>
 
 <section>
 <h2>4. What data is and is not collected</h2>
-<p><strong>We collect no personal data.</strong> Mergio has no account system of its own, and you never need to sign in to use it. There is no analytics, no crash reporting, no advertising, no analytics or advertising SDK, and no server operated by us. Nothing you write, read, or search for is sent to us. It reaches a third party only if you keep a repository in iCloud Drive or choose to push it to a Git server (see section 5).</p>
+<p><strong>We do not collect your notes or personal identity information.</strong> Mergio has no account system of its own, and you never need to sign in to use it. There is no behavioral analytics, no crash reporting, no advertising, and no server operated by us. Nothing you write, read, or search for is sent to us. It reaches a third party only if you keep a repository in iCloud Drive or choose to push it to a Git server (see section 5).</p>
 <p>Mergio keeps a small amount of app settings on your device only — for example your appearance, language, and editor preferences, and which repositories you have opened — so that it can restore them the next time you launch it. Those settings do not leave your device, except custom themes (see iCloud Drive below) and device backups that you control (iCloud Backup or a computer backup).</p>
 <p>Two things in the app are handled by Apple, not by us:</p>
 <ul>
   <li><strong>iCloud Drive</strong> — if you keep a repository in iCloud Drive, Apple’s iCloud service syncs those files, and any custom themes you create, between your devices.</li>
-  <li><strong>In-App Purchase</strong> — the App Store processes payment for Mergio Pro (see section 8).</li>
+  <li><strong>In-App Purchase</strong> — the App Store processes payment for Mergio Pro; we also use a third-party subscription analytics service, <strong>RevenueCat</strong>, to record anonymous purchase and subscription status (see section 8).</li>
 </ul>
-<p>Mergio connects to the network in only three cases: when a note links to an image by web address, when you use a Git remote or sign in to a Git service, and when it shows commit authors’ profile pictures for a repository hosted on GitHub or GitLab (see section 5). We never receive your notes.</p>
+<p>Mergio connects to the network in only four cases: when a note links to an image by web address; when you use a Git remote or sign in to a Git service; when it shows commit authors’ profile pictures for a repository hosted on GitHub or GitLab (see section 5); and when you open the Pro purchase screen, make or restore a purchase, or redeem a code, to sync anonymous purchase status with the App Store and RevenueCat (see section 8). We never receive your notes.</p>
 </section>
 
 <section>
 <h2>5. Where your notes are stored</h2>
-<p>Your notes are ordinary Markdown (<code>.md</code>) files, and any images you insert are ordinary image files. They live in one of two places:</p>
+<p>Your notes are ordinary Markdown (<code>.md</code>) files, and any images you insert are ordinary image files. Repositories can be stored in these locations.</p>
 <ul>
+  <li><strong>Mergio’s local app storage</strong> — on iPhone and iPad, this appears in Files under <strong>On My iPhone → Mergio</strong> or <strong>On My iPad → Mergio</strong>. The Mac keeps its built-in sample repository in the app container.</li>
   <li><strong>A folder you choose yourself</strong> — picked by you in the system folder picker. Mergio can only read and write inside folders you have opened.</li>
   <li><strong>Mergio’s own folder in iCloud Drive</strong> — shown in the Files app and in Finder as <strong>iCloud Drive → Mergio</strong>. That folder is in <em>your</em> iCloud account and is synced by Apple. We have no server and no copy of it.</li>
 </ul>
 <p>You can add, switch between, and remove repositories at any time in the app. Removing a repository from Mergio does not delete the folder or anything in it.</p>
 <p><strong>Git remotes (optional).</strong> Mergio connects to a Git server only when you add a remote, clone, fetch, pull, push, or sign in. It connects directly from your device to the server you chose, such as GitHub, GitLab, or your own server. When you fetch, pull, or push, that server receives or sends the repository’s contents, including notes, file names, commit messages, and the author name and email you entered. Nothing passes through us, and that service’s own privacy policy applies to what it receives.</p>
 <p><strong>Git credentials.</strong> Access tokens, GitHub sign-in tokens, and SSH private keys are stored in the Keychain on this device. They are not synced to your other devices, can’t be restored to a different device, and we never receive them. Tokens are sent only to the server they were added for; SSH private keys never leave your device. You sign in to GitHub on GitHub’s own page, so Mergio never sees your password.</p>
-<p><strong>Commit author pictures.</strong> For a Git repository whose remote is on GitHub or GitLab, Mergio shows each commit author’s profile picture from that same service. To look them up, it sends that service — directly from your device — the repository’s name and the commits on screen (GitHub), or the author email addresses recorded in those commits (GitLab). It asks no other service, such as Gravatar. You can turn this off in Settings → Version Control → Show Avatars from GitHub and GitLab; authors then show their initial instead.</p>
+<p><strong>Commit author pictures.</strong> For GitHub or GitLab repositories, Mergio requests commit authors’ profile pictures directly from the host. For GitHub, the request identifies the repository and commits shown. If you haven’t connected a GitHub account, looking up a co-author can also send the email address recorded for that co-author in the commit to GitHub’s public commit search API. GitLab lookups use author email addresses recorded in the commits. You can turn off these requests in Settings → Version Control → Show Avatars from GitHub and GitLab.</p>
 <p><strong>Earlier versions on this device.</strong> In repositories without Git version control, Mergio keeps earlier versions of your notes in its own folder on this device, so that you can compare and restore them. They are kept for 30 days, are not synced to your other devices, and are never sent anywhere. You can delete them at any time in Settings → General → Version History → Clear.</p>
 <p><strong>Items you share to Mergio.</strong> When you send text, a link, or images to Mergio with the Share button in another app, they wait in a folder on this device that only Mergio and its share extension can read, until Mergio saves them as a note in the repository you chose. The share extension also keeps the names of your repositories there so it can offer them.</p>
 <p>Apple’s own handling of iCloud and App Store data is described in Apple’s privacy policy.</p>
@@ -127,10 +128,10 @@
 <h2>6. What Mergio does not do</h2>
 <ul>
   <li>It does not ask you to create a Mergio account or sign in. You sign in only to a Git service you choose to connect.</li>
-  <li>It does not collect personal information, usage statistics, diagnostics, or crash reports.</li>
+  <li>It does not collect personal identity information, usage or editing analytics, diagnostics, or crash reports.</li>
   <li>It does not show advertising or use your data for advertising.</li>
   <li>It does not track you across apps or websites.</li>
-  <li>It does not include any analytics, advertising, or crash-reporting SDK.</li>
+  <li>It does not include any advertising, cross-app tracking, or crash-reporting SDK (aside from RevenueCat for anonymous purchase-status analytics described in section 8, no other analytics SDK is included).</li>
   <li>It does not send your notes, your file names, or your search terms to us. Notes and file names leave your device only through iCloud Drive, if you keep a repository there, or when you push to a Git server you chose.</li>
   <li>It does not read files you have not chosen: the app is sandboxed and can only reach the folders you have opened and its own folder in iCloud Drive.</li>
 </ul>
@@ -161,8 +162,8 @@
     </tr>
     <tr>
       <td><strong>Camera</strong> (iOS / iPadOS)</td>
-      <td>When you choose Take Photo or Scan Documents from the insert-image button.</td>
-      <td>You cannot take a photo or scan a document. Everything else keeps working.</td>
+      <td>When you choose Take Photo, Scan Documents, or Scan Text from the insert-image button.</td>
+      <td>You cannot take photos or scan documents or text using the camera. Other features remain available.</td>
     </tr>
     <tr>
       <td><strong>Local network</strong></td>
@@ -186,21 +187,22 @@
   <li><strong>Refunds</strong> are handled by Apple under the App Store terms; we cannot issue them ourselves.</li>
   <li>Purchases are governed by <strong>Apple’s standard End User License Agreement</strong> (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/internet-services/itunes/dev/stdeula</a>).</li>
 </ul>
-<p>We do not receive your name, email address, or payment details from Apple. The App Store provides developers only with aggregate sales information that does not identify individual customers.</p>
-<p>The free version of Mergio is a complete Markdown editor; it is limited to 3 repositories and 500 notes and folders. <strong>Notes you already have are never locked</strong>: you can always open, edit, export, and delete them.</p>
+<p><strong>Subscription analytics (RevenueCat).</strong> When you open the Pro purchase screen, make or restore a purchase, redeem a code, or launch the app with an active Pro entitlement, Mergio uses <strong>RevenueCat</strong> (provided by RevenueCat, Inc.) to sync App Store transaction receipts, product and subscription status, and an anonymous, locally generated App User ID. This data is <strong>not linked to your personal identity</strong> and is <strong>not used to track you across apps or websites</strong>; it is used solely to measure subscription and lifetime purchase revenue, renewals, and refunds. Mergio never sends your notes, file names, email address, or payment details to RevenueCat. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a> for details.</p>
+<p>We do not receive your name, email address, or payment details from Apple or RevenueCat.</p>
+<p>The free version includes unlimited notes and folders and up to two workspaces. <strong>Existing notes remain accessible</strong> for opening, editing, exporting, and deleting.</p>
 </section>
 
 <section>
 <h2>9. Children’s privacy</h2>
-<p>Mergio is a general-purpose notes app and is not directed at children. Because Mergio collects no personal information from anyone, it collects none from children either. There is no account and no profile, and we hold no data about a child that a parent or guardian would need to review or delete. In-App Purchases go through the App Store and are subject to the Apple Account and Family Sharing settings you control.</p>
+<p>Mergio is a general-purpose notes app and is not directed at children. Because we do not collect personal identity information from anyone, we collect none from children either. There is no account and no profile, and we hold no personal profile about a child that a parent or guardian would need to review or delete. In-App Purchases go through the App Store and are subject to the Apple Account and Family Sharing settings you control.</p>
 </section>
 
 <section>
 <h2>10. Retention and deletion</h2>
-<p>We hold no copy of your notes or your data, so there is nothing on our side to retain or delete.</p>
+<p>We hold no copy of your notes or any personal profile on our side (RevenueCat stores only anonymous transaction records for subscription analytics, as described in section 8).</p>
 <ul>
   <li><strong>Deleting a note or a folder in Mergio deletes the file</strong> — by default it moves to the system Trash, or it is deleted permanently if you choose that in Settings.</li>
-  <li><strong>Deleting the app does not delete your notes.</strong> They stay in the folders you have opened and in iCloud Drive → Mergio.</li>
+  <li><strong>On iPhone and iPad, deleting Mergio also deletes repositories stored in its local app container, including their notes and attachments.</strong> Repositories in iCloud Drive or in other locations outside that container stay in place. Before deleting Mergio, open Files, go to <strong>On My iPhone → Mergio</strong> or <strong>On My iPad → Mergio</strong>, and copy the entire repository folder, including its attachments, to a folder outside Mergio, such as one in iCloud Drive. Open the copy to check that the notes and attachments are there.</li>
   <li><strong>To remove what Mergio put in iCloud Drive</strong>, use <strong>Settings → iCloud → Manage Storage → Delete Data from iCloud</strong>. This deletes everything in the app’s iCloud Drive folder and syncs that deletion to every device signed in to your iCloud account; it cannot be undone. Folders you picked yourself are not affected.</li>
   <li><strong>To stop using a folder</strong>, remove that repository in the app. The folder and its contents are left exactly as they are.</li>
   <li><strong>To delete earlier versions saved on this device</strong>, go to Settings → General → Version History and choose Clear. Versions older than 30 days are deleted automatically.</li>
