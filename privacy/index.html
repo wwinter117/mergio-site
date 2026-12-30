@@ -78,7 +78,7 @@
 </nav>
 
 <h1>Mergio Privacy Policy</h1>
-<p class="meta">Applies to: Mergio for iOS, iPadOS, and macOS<br>Effective date: <strong>2026-12-06</strong></p>
+<p class="meta">Applies to: Mergio for iOS, iPadOS, and macOS<br>Effective date: <strong>2026-12-30</strong></p>
 
 <section>
 <h2>1. Who this policy is from</h2>
@@ -87,7 +87,7 @@
 
 <section>
 <h2>2. Effective date</h2>
-<p>This policy takes effect on <strong>2026-12-06</strong> and replaces any earlier privacy policy for Mergio.</p>
+<p>This policy takes effect on <strong>2026-12-30</strong> and replaces any earlier privacy policy for Mergio.</p>
 </section>
 
 <section>
@@ -97,14 +97,15 @@
 
 <section>
 <h2>4. What data is and is not collected</h2>
-<p><strong>We do not collect your notes or personal identity information.</strong> Mergio has no account system of its own, and you never need to sign in to use it. There is no behavioral analytics, no crash reporting, no advertising, and no server operated by us. Nothing you write, read, or search for is sent to us. It reaches a third party only if you keep a repository in iCloud Drive or choose to push it to a Git server (see section 5).</p>
+<p><strong>We do not collect your notes or personal identity information.</strong> Mergio has no account system of its own, and you never need to sign in to use it. There is no behavioral analytics, no crash reporting, and no advertising. We do not operate a server that stores your notes or personal data; the only server we run is the static website at <a href="https://owliai.com">owliai.com</a>, which hosts the app’s download, support and policy pages, and a small version file used for update checks. Nothing you write, read, or search for is sent to us. It reaches a third party only if you keep a repository in iCloud Drive or choose to push it to a Git server (see section 5).</p>
 <p>Mergio keeps a small amount of app settings on your device only — for example your appearance, language, and editor preferences, and which repositories you have opened — so that it can restore them the next time you launch it. Those settings do not leave your device, except custom themes (see iCloud Drive below) and device backups that you control (iCloud Backup or a computer backup).</p>
-<p>Two things in the app are handled by Apple, not by us:</p>
+<p>Two things in the App Store version are handled by Apple, not by us:</p>
 <ul>
   <li><strong>iCloud Drive</strong> — if you keep a repository in iCloud Drive, Apple’s iCloud service syncs those files, and any custom themes you create, between your devices.</li>
   <li><strong>In-App Purchase</strong> — the App Store processes payment for Mergio Pro; we also use a third-party subscription analytics service, <strong>RevenueCat</strong>, to record anonymous purchase and subscription status (see section 8).</li>
 </ul>
-<p>Mergio connects to the network in only four cases: when a note links to an image by web address; when you use a Git remote or sign in to a Git service; when it shows commit authors’ profile pictures for a repository hosted on GitHub or GitLab (see section 5); and when you open the Pro purchase screen, make or restore a purchase, or redeem a code, to sync anonymous purchase status with the App Store and RevenueCat (see section 8). We never receive your notes.</p>
+<p>The Mac version downloaded from our website is free with all features unlocked and does not use In-App Purchase or RevenueCat (see section 8).</p>
+<p>Mergio connects to the network only in these cases: when a note links to an image by web address; when you use a Git remote or sign in to a Git service; when it shows commit authors’ profile pictures for a repository hosted on GitHub or GitLab (see section 5); when the Mac version downloaded from our website checks for updates by requesting a static version file from <code>owliai.com</code> (at most once every 24 hours on launch, and when you choose <strong>Check for Updates…</strong>; the request carries no cookie, account, or device identifier); when you download a <code>.dmg</code> from our website in your browser; and, in the App Store version for iPhone and iPad, when you open the Pro purchase screen, make or restore a purchase, or redeem a code, to sync anonymous purchase status with the App Store and RevenueCat (see section 8). We never receive your notes.</p>
 </section>
 
 <section>
@@ -113,7 +114,7 @@
 <ul>
   <li><strong>Mergio’s local app storage</strong> — on iPhone and iPad, this appears in Files under <strong>On My iPhone → Mergio</strong> or <strong>On My iPad → Mergio</strong>. The Mac keeps its built-in sample repository in the app container.</li>
   <li><strong>A folder you choose yourself</strong> — picked by you in the system folder picker. Mergio can only read and write inside folders you have opened.</li>
-  <li><strong>Mergio’s own folder in iCloud Drive</strong> — shown in the Files app and in Finder as <strong>iCloud Drive → Mergio</strong>. That folder is in <em>your</em> iCloud account and is synced by Apple. We have no server and no copy of it.</li>
+  <li><strong>Mergio’s own folder in iCloud Drive</strong> — shown in the Files app and in Finder as <strong>iCloud Drive → Mergio</strong>. That folder is in <em>your</em> iCloud account and is synced by Apple. We have no server copy of it; the static website at owliai.com never receives your notes.</li>
 </ul>
 <p>You can add, switch between, and remove repositories at any time in the app. Removing a repository from Mergio does not delete the folder or anything in it.</p>
 <p><strong>Git remotes (optional).</strong> Mergio connects to a Git server only when you add a remote, clone, fetch, pull, push, or sign in. It connects directly from your device to the server you chose, such as GitHub, GitLab, or your own server. When you fetch, pull, or push, that server receives or sends the repository’s contents, including notes, file names, commit messages, and the author name and email you entered. Nothing passes through us, and that service’s own privacy policy applies to what it receives.</p>
@@ -132,7 +133,7 @@
   <li>It does not show advertising or use your data for advertising.</li>
   <li>It does not track you across apps or websites.</li>
   <li>It does not include any advertising, cross-app tracking, or crash-reporting SDK (aside from RevenueCat for anonymous purchase-status analytics described in section 8, no other analytics SDK is included).</li>
-  <li>It does not send your notes, your file names, or your search terms to us. Notes and file names leave your device only through iCloud Drive, if you keep a repository there, or when you push to a Git server you chose.</li>
+  <li>It does not send your notes, your file names, or your search terms to us. Notes and file names leave your device only through iCloud Drive, if you keep a repository there, or when you push to a Git server you chose. The Mac version’s update check retrieves a static version file and sends no notes, file names, search terms, account, or device identifier.</li>
   <li>It does not read files you have not chosen: the app is sandboxed and can only reach the folders you have opened and its own folder in iCloud Drive.</li>
 </ul>
 </section>
@@ -178,7 +179,8 @@
 
 <section>
 <h2>8. Purchases and subscriptions</h2>
-<p><strong>Mergio Pro</strong> is sold only through Apple’s In-App Purchase, in three forms: a yearly subscription, a monthly subscription, and a one-time Lifetime Unlock.</p>
+<p><strong>Mac version downloaded from our website.</strong> Mergio for Mac downloaded from <a href="https://owliai.com/mergio">owliai.com/mergio</a> is free with all features unlocked. That build does not use In-App Purchase, StoreKit, or RevenueCat, and it has no Pro screen or subscription. The rest of this section describes Mergio Pro in the App Store version for iPhone and iPad.</p>
+<p>In the App Store version for iPhone and iPad, <strong>Mergio Pro</strong> is sold only through Apple’s In-App Purchase, in three forms: a yearly subscription, a monthly subscription, and a one-time Lifetime Unlock.</p>
 <ul>
   <li><strong>Apple handles the payment.</strong> The charge goes to your Apple Account. We never see or store your payment method, card number, billing address, or Apple Account.</li>
   <li><strong>Subscriptions renew automatically</strong> unless you cancel at least 24 hours before the end of the current period. The App Store shows the price and the renewal terms before you confirm; prices can vary by region.</li>
@@ -199,7 +201,7 @@
 
 <section>
 <h2>10. Retention and deletion</h2>
-<p>We hold no copy of your notes or any personal profile on our side (RevenueCat stores only anonymous transaction records for subscription analytics, as described in section 8).</p>
+<p>We hold no copy of your notes or any personal profile on our side (on the App Store version for iPhone and iPad, RevenueCat stores only anonymous transaction records for subscription analytics, as described in section 8).</p>
 <ul>
   <li><strong>Deleting a note or a folder in Mergio deletes the file</strong> — by default it moves to the system Trash, or it is deleted permanently if you choose that in Settings.</li>
   <li><strong>On iPhone and iPad, deleting Mergio also deletes repositories stored in its local app container, including their notes and attachments.</strong> Repositories in iCloud Drive or in other locations outside that container stay in place. Before deleting Mergio, open Files, go to <strong>On My iPhone → Mergio</strong> or <strong>On My iPad → Mergio</strong>, and copy the entire repository folder, including its attachments, to a folder outside Mergio, such as one in iCloud Drive. Open the copy to check that the notes and attachments are there.</li>
